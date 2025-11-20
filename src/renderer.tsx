@@ -26,8 +26,8 @@
  * ```
  */
 
+import { render } from "preact";
+import App from "./components/App.js";
 import "./index.css";
 
-console.log(
-  '👋 This message is being logged by "renderer.ts", included via Vite',
-);
+render(<App />, document.getElementById("app")!);

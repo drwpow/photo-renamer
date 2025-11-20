@@ -1,13 +1,19 @@
 <!doctype html>
 <html>
   <head>
-    <meta charset="UTF-8" />
-    <title>Hello World!</title>
-
+    <meta charset="utf8" />
+     <meta
+       http-equiv="Content-Security-Policy"
+       content="default-src 'self'; script-src 'self'; style-src 'unsafe-inline'"
+     />
+     <meta
+       http-equiv="X-Content-Security-Policy"
+       content="default-src 'self'; script-src 'self'; style-src 'unsafe-inline'"
+     />
+    <title>📷 Photo renamer</title>
   </head>
   <body>
-    <h1>💖 Hello World!</h1>
-    <p>Welcome to your Electron application.</p>
-    <script type="module" src="/src/renderer.ts"></script>
+   <div id="app"></div>
+    <script type="module" src="./src/renderer.tsx"></script>
   </body>
 </html>

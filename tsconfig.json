@@ -3,14 +3,15 @@
     "allowJs": true,
     "baseUrl": ".",
     "esModuleInterop": true,
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
     "module": "NodeNext",
     "moduleResolution": "nodenext",
     "noImplicitAny": true,
     "outDir": "dist",
-    "resolveJsonModule": true,
     "skipLibCheck": true,
+    "strict": true,
     "sourceMap": true,
-    "target": "ESNext",
-    "verbatimModuleSyntax": true
+    "target": "ESNext"
   }
 }
